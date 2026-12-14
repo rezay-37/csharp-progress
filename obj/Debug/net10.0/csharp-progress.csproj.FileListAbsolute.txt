@@ -1,0 +1,15 @@
+/workspaces/csharp-progress/bin/Debug/net10.0/csharp-progress
+/workspaces/csharp-progress/bin/Debug/net10.0/csharp-progress.deps.json
+/workspaces/csharp-progress/bin/Debug/net10.0/csharp-progress.runtimeconfig.json
+/workspaces/csharp-progress/bin/Debug/net10.0/csharp-progress.dll
+/workspaces/csharp-progress/bin/Debug/net10.0/csharp-progress.pdb
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.AssemblyInfoInputs.cache
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.AssemblyInfo.cs
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.csproj.CoreCompileInputs.cache
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.sourcelink.json
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.dll
+/workspaces/csharp-progress/obj/Debug/net10.0/refint/csharp-progress.dll
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.pdb
+/workspaces/csharp-progress/obj/Debug/net10.0/csharp-progress.genruntimeconfig.cache
+/workspaces/csharp-progress/obj/Debug/net10.0/ref/csharp-progress.dll
