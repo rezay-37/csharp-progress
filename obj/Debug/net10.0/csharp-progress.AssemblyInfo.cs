@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("csharp-progress")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e738a94ccbe5d1dee0cc29b4b15b9994efeb594e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+896cddd22a6eab0c51682c885b5aef937afbcf89")]
 [assembly: System.Reflection.AssemblyProductAttribute("csharp-progress")]
 [assembly: System.Reflection.AssemblyTitleAttribute("csharp-progress")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
